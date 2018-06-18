@@ -6,7 +6,7 @@
 - podanie pełnych danych logowania - logowanie zakończone sukcesem
 - podanie niepełnych danych logowania (brak np: loginu) - błąd logowania
 
-## **3) Dodawanie produktów do koszyka
+## **3) Dodawanie produktów do koszyka**
 - wybór rozmiaru ubrania i dodanie do koszyka co najmniej jednego produktu
 - próba dodania ubrania bez podania rozmiaru - brak możliwości dodnia
 
