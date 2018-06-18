@@ -1,6 +1,6 @@
 **1) Rejestracja konta**
-# pełna rejestracja - prawidłowe wypełnienie wszystkich pól - rejestracja zakończona sukcesem
-# walidacja jeśli jakieś pola nie są wypełnione - rejestracja niezakończona
+### # pełna rejestracja - prawidłowe wypełnienie wszystkich pól - rejestracja zakończona sukcesem
+### # walidacja jeśli jakieś pola nie są wypełnione - rejestracja niezakończona
 
 **2) Logowanie na konto**
 # podanie pełnych danych logowania - logowanie zakończone sukcesem
