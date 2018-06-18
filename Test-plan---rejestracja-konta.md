@@ -15,7 +15,7 @@
 - podaj swoje imię - **imię niewybrane**
 - podaj swoje nazwisko - **nazwisko wypełnione**
 - podaj numer telefonu - **numer telefonu wypełniony**
-- podaj adres email - **adress emial nie wypełniony**
+- podaj adres email - **adres email nie wypełniony**
 - podaj swoje hasło - **hasło wypełnione**
 - powtórz hasło - **powtórzone hasło prawidłowe**
 - akceptacja regulaminu - **pole do regulaminu zaznaczone**
