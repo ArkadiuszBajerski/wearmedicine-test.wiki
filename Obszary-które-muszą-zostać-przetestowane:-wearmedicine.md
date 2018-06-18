@@ -22,6 +22,10 @@
 - wybór metody płatności
 - zamówienie zakończone sukcesem
 
+## **Komentarz**
+Platforma jest ta bardzo rozbudowana więc ilość testów jakichkolwiek będzie rosła wykładniczo. 
+Sporo obszarów wymaga testowania począwszy od dostępnych produktów dla danej płci, po kwestie rozmiarów, promocji, ilości salonów itp itd. Jako, że jest to platforma która służy do zamawiania produktów podane przeze mnie 5 głównych punktów wydaje się kluczowe do sprawdzenia
+
 
 
 
